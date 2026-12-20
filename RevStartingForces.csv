@@ -1033,9 +1033,9 @@ Doornik,6,,,,1
 Dorin,1,Empire,Generate_Force,1,
 Dorin,2,,,,1
 Dorin,3,,,,1
-Dorin,4,,,,1
-Dorin,5,,,,1
-Dorin,6,,,,1
+Dorin,4,Rebel,Generate_Force,1,
+Dorin,5,,,,4
+Dorin,6,,,,4
 Dravian_Starport,1,Independent_Forces,Generate_Force,1,
 Dravian_Starport,2,,,,1
 Dravian_Starport,3,,,,1
